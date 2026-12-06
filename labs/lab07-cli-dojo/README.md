@@ -42,5 +42,4 @@ Aisulu · Started: 08:17 AM · Finished: 10:21 AM
 - On challenge 20, the first run of `sfc /verifyonly` returned `There is a system repair pending which requires reboot to complete`, so I rebooted the guest via `shutdown /r /t 0` and ran `sfc /verifyonly` again until it completed at 100%.
 
 ## AI use
-## AI use
 Used an AI assistant for occasional command syntax explanations and troubleshooting guidance (`Access is denied`, `forfiles` date formatting). All commands and testing were executed by me in the guest, and I compiled and verified the final `README.md`.
