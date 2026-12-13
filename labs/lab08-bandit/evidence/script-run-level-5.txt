@@ -1,9 +1,11 @@
 Script started on 2026-12-13 18:01:50+00:00 [COMMAND="./scripts/bandit.sh 5" TERM="linux" TTY="/dev/tty1" COLUMNS="160" LINES="50"]
-The authenticity of host '[bandit.labs.overthewire.org]:2220 ([13.63.111.222]:2220)' can't be established.
+
+The authenticity of host '[bandit.labs.overthewire.org]:2220 ([13.63.111.222]:2220)' can't be established.
 ED25519 key fingerprint is: SHA256:C2ihUBV7ihnV1wUXRb4RrEcLfXC5CXlhmAAM/urerLY
 This key is not known by any other names.
 Are you sure you want to continue connecting (yes/no/[fingerprint])? yes
-Warning: Permanently added '[bandit.labs.overthewire.org]:2220' (ED25519) to the list of known hosts.
+Warning: Permanently added '[bandit.labs.overthewire.org]:2220' (ED25519) to the list of known hosts.
+
                          _                     _ _ _   
                         | |__   __ _ _ __   __| (_) |_ 
                         | '_ \ / _` | '_ \ / _` | | __|
@@ -15,7 +17,8 @@ Warning: Permanently added '[bandit.labs.overthewire.org]:2220' (ED25519) to the
             More information on http://www.overthewire.org/wargames
 
 backend: gibson-0
-bandit5@bandit.labs.overthewire.org's password: 
+
+bandit5@bandit.labs.overthewire.org's password: 
 
       ,----..            ,----,          .---.
      /   /   \         ,/   .`|         /. ./|
@@ -99,9 +102,12 @@ discord or IRC.
   Enjoy your stay!
 
 ]3008;start=a3245ef1-d498-4aa4-94af-8d73d0cbd5a2;type=shell;machineid=ec21caf08cfdfe937b9cee1512c61281;user=bandit5;hostname=gibson-0;bootid=09b7f708-8c14-47de-bea8-bb5234a0127e;pid=3;cwd=/home/bandit5\[?2004hbandit5@bandit:~$ whoami
-[?2004l]3008;start=614a75a5-8f99-4edb-ab96-a100af73147c;type=command;machineid=ec21caf08cfdfe937b9cee1512c61281;user=bandit5;hostname=gibson-0;bootid=09b7f708-8c14-47de-bea8-bb5234a0127e;pid=3;cwd=/home/bandit5\bandit5
+[?2004l
+]3008;start=614a75a5-8f99-4edb-ab96-a100af73147c;type=command;machineid=ec21caf08cfdfe937b9cee1512c61281;user=bandit5;hostname=gibson-0;bootid=09b7f708-8c14-47de-bea8-bb5234a0127e;pid=3;cwd=/home/bandit5\bandit5
 ]3008;end=614a75a5-8f99-4edb-ab96-a100af73147c;exit=success\]3008;start=a3245ef1-d498-4aa4-94af-8d73d0cbd5a2;type=shell;machineid=ec21caf08cfdfe937b9cee1512c61281;user=bandit5;hostname=gibson-0;bootid=09b7f708-8c14-47de-bea8-bb5234a0127e;pid=3;cwd=/home/bandit5\[?2004hbandit5@bandit:~$ exit
-[?2004l]3008;start=9ed10a45-091d-472b-9c4b-a2739e8063d3;type=command;machineid=ec21caf08cfdfe937b9cee1512c61281;user=bandit5;hostname=gibson-0;bootid=09b7f708-8c14-47de-bea8-bb5234a0127e;pid=3;cwd=/home/bandit5\logout
-Connection to bandit.labs.overthewire.org closed.
+[?2004l
+]3008;start=9ed10a45-091d-472b-9c4b-a2739e8063d3;type=command;machineid=ec21caf08cfdfe937b9cee1512c61281;user=bandit5;hostname=gibson-0;bootid=09b7f708-8c14-47de-bea8-bb5234a0127e;pid=3;cwd=/home/bandit5\logout
+Connection to bandit.labs.overthewire.org closed.
+
 
 Script done on 2026-12-13 18:03:44+00:00 [COMMAND_EXIT_CODE="0"]
