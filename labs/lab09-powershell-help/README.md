@@ -1,6 +1,6 @@
 # Lab 9 — The help-system scavenger hunt
 
-Driver first half: Serikbayeva
+Name: Aisulu S.
 Machine: Maibenben X16C DESKTOP-PN2SJNK — Windows 11 guest VM (NT 10.0.26100.0), PowerShell 7.6.11
 Date: 27.12.2026
 
